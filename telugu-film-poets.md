@@ -56,8 +56,8 @@ allowfullscreen>
 *"Enni kaburulu ampene, enni kommalu ampeno...  
 Poola gali rekkala paina, neeli mabbu payala payana, andena okatina..."*
 
-*"How many messages did it send, how many branches did it touch?  
-Carried on the wings of the flower-scented breeze, travelling across the blue clouds — did even one of them reach you?"*
+*"How many messages did I send, how many branches did it touch?  
+Carried on the wings of the flower-scented breeze, travelling across the blue clouds : did even one of them reach you?"*
 
 There is something incredibly delicate about these lines. Nature becomes a messenger of love, carrying unspoken feelings across distances. The breeze, the flowers and the clouds seem to participate in this silent conversation.
 
