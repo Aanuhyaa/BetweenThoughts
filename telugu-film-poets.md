@@ -16,7 +16,7 @@ Telugu film poetry has explored this emotion in countless ways. Through nature a
 
 Let's see how.
 
-**1.Pingali Nagendra Rao**
+### **1.Pingali Nagendra Rao**
 
 Lets begin with the legendary Pingali Nagendra Rao, fondly known as Pingali.
 
