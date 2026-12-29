@@ -38,3 +38,27 @@ Pingali gives us the answer through this iconic song:
 "Kala lone oka melakuva ga... aa melakuva lone oka kala ga..." - "Like a moment of wakefulness within a dream... and like a dream within that very moment of wakefulness..."
 
 His genius lies in the way he plays with language and thought. What might otherwise be a simple expression of romantic longing becomes a delightful interplay of dreams and reality, wakefulness and imagination. He transforms an emotion into a playful linguistic dance, where wit, imagination and romance come together effortlessly.
+
+### **2. Devulapalli Krishna Sastry**
+
+Next, we have Devulapalli Krishna Sastry, one of the towering figures of modern Telugu literature. Fondly known as *Bhava Kavi*, he possessed an extraordinary ability to translate the subtlest of emotions into poetry.
+
+We are fortunate that some of his literary masterpieces found their way into cinema.
+
+Take *Kusalama* from the film *Balipeetam*, for instance:
+
+<iframe width="560" height="315"
+src="https://www.youtube.com/embed/W-HaKt9xa1E"
+title="Telugu film song"
+allowfullscreen>
+</iframe>
+
+*"Enni kaburulu ampene, enni kommalu ampeno...  
+Poola gali rekkala paina, neeli mabbu payala payana, andena okatina..."*
+
+*"How many messages did it send, how many branches did it touch?  
+Carried on the wings of the flower-scented breeze, travelling across the blue clouds — did even one of them reach you?"*
+
+There is something incredibly delicate about these lines. Nature becomes a messenger of love, carrying unspoken feelings across distances. The breeze, the flowers and the clouds seem to participate in this silent conversation.
+
+Devulapalli doesn't merely describe longing; he paints it. His poetry unfolds like a landscape, where nature and human emotion become inseparable.
