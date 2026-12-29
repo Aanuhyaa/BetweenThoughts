@@ -35,7 +35,6 @@ Pingali gives us the answer through this iconic song:
   allowfullscreen>
 </iframe>
 
-
 "Kala lone oka melakuva ga... aa melakuva lone oka kala ga..." - "Like a moment of wakefulness within a dream... and like a dream within that very moment of wakefulness..."
 
 His genius lies in the way he plays with language and thought. What might otherwise be a simple expression of romantic longing becomes a delightful interplay of dreams and reality, wakefulness and imagination. He transforms an emotion into a playful linguistic dance, where wit, imagination and romance come together effortlessly.
