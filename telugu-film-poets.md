@@ -15,3 +15,24 @@ In Telugu, this emotion is often described as **viraham** the yearning that come
 Telugu film poetry has explored this emotion in countless ways. Through nature and philosophy, playful wordplay and evocative metaphors, or moments of quiet introspection, each lyricist gives longing a distinct voice.
 
 Let's see how.
+
+**1.Pingali Nagendra Rao**
+
+Lets begin with the legendary Pingali Nagendra Rao, fondly known as Pingali.
+
+A prolific screenwriter and master wordsmith, Pingali was celebrated for his wit, playful imagination and extraordinary command of the Telugu language. His dialogues and songs were often infused with humour, clever wordplay and delightful linguistic experimentation. Chances are, many of your favourite films from yesteryear bear his unmistakable touch.
+
+Now, what happens when a hero and heroine long for each other but find themselves separated by distance? In Mayabazar, they somehow manage to express their feelings through the Priyadarshini - essentially, a mythological era video call!
+
+Pingali gives us the answer through this iconic song:
+"Neevena Nannu Talachinadi" from Mayabazar.
+<iframe width="560" height="315"
+src="https://www.youtube.com/embed/HS5k195SEFQ"
+title="Telugu film song"
+frameborder="0"
+allowfullscreen>
+</iframe>
+
+"Kala lone oka melakuva ga... aa melakuva lone oka kala ga..." - "Like a moment of wakefulness within a dream... and like a dream within that very moment of wakefulness..."
+
+His genius lies in the way he plays with language and thought. What might otherwise be a simple expression of romantic longing becomes a delightful interplay of dreams and reality, wakefulness and imagination. He transforms an emotion into a playful linguistic dance, where wit, imagination and romance come together effortlessly.
