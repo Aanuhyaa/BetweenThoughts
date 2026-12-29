@@ -27,7 +27,7 @@ Now, what happens when a hero and heroine long for each other but find themselve
 Pingali gives us the answer through this iconic song:
 "Neevena Nannu Talachinadi" from Mayabazar.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/HS5k195SEFQ" title="Telugu film song" frameborder="0" allowfullscreen></iframe>
+<iframe src="https://www.youtube.com/embed/HS5k195SEFQ" width="560" height="315" allowfullscreen></iframe>
 
 "Kala lone oka melakuva ga... aa melakuva lone oka kala ga..." - "Like a moment of wakefulness within a dream... and like a dream within that very moment of wakefulness..."
 
