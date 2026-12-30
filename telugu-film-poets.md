@@ -117,4 +117,4 @@ There is a striking contrast in these lines. A night that once held the brightne
 
 The longing here goes beyond missing a person. It is also a yearning for a time that has passed, for a happiness that once existed, and for a spark that seems to have disappeared.
 
-Dasarathi gives separation a certain weight — the ache of remembering what life once felt like.
+Dasarathi gives separation a certain weight, the ache of remembering what life once felt like.
