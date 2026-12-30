@@ -118,3 +118,36 @@ There is a striking contrast in these lines. A night that once held the brightne
 The longing here goes beyond missing a person. It is also a yearning for a time that has passed, for a happiness that once existed, and for a spark that seems to have disappeared.
 
 Dasarathi gives separation a certain weight, the ache of remembering what life once felt like.
+
+## 5. Acharya Athreya
+
+Athreya was both a contemporary of and a poetic counterpart to Sri Sri and Dasarathi. Often called *Manasu Kavi*, he was the poet who gave Telugu film songs a distinctive emotional soul. He possessed an exceptional understanding of human emotions and the delicate complexities of relationships.
+
+His writing moves effortlessly between pain and peace, dreams and reality, philosophy and everyday life.
+
+Athreya's longing is particularly beautiful because it is rarely loud or dramatic. It doesn't demand attention. It simply exists, quietly occupying the spaces between thoughts.
+
+Take *Neevu Leka Veena Mogalenu Annadi* from *Dr. Chakravarthy*:
+<iframe
+  width="560"
+  height="315"
+  src="https://www.youtube.com/embed/kl5pW2ukseM"
+  title="Neevu Leka Veena Mogalenu Annadi - Dr. Chakravarthy"
+  frameborder="0"
+  allowfullscreen>
+</iframe>
+
+“Jaji poolu neeki roju roju pooche,
+Choochi choochi paapam somasillipoye,
+Chandamama neeki tongi tongi chusi,
+Sarasanu levani allukalu boye…”
+And then:
+“Kalalu leni neeku kalalu kuda rave,
+Talupulani neeku terchi vunchinanu,
+Talapulu enno dachivunchinanu…”
+
+The imagery is tender, almost intimate. Flowers bloom, the moon waits, and dreams and thoughts remain behind closed doors.
+
+Love here turns inward. It becomes a quiet murmur, a secret prayer, an emotion that doesn't need to be announced.
+
+Athreya's *viraham* isn't simply despair. It is an awareness of love, of absence, and of the many emotions that exist between the two.
