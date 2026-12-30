@@ -25,7 +25,7 @@ A prolific screenwriter and master wordsmith, Pingali was celebrated for his wit
 Now, what happens when a hero and heroine long for each other but find themselves separated by distance? In Mayabazar, they somehow manage to express their feelings through the Priyadarshini - essentially, a mythological era video call!
 
 Pingali gives us the answer through this iconic song:
-"Neevena Nannu Talachinadi" from Mayabazar.
+"Neevena Nanu Talachinadi" from Mayabazar.
 
 <iframe
   width="560"
@@ -60,5 +60,32 @@ Poola gali rekkala paina, neeli mabbu payala payana, andena okatina..."*
 Carried on the wings of the flower-scented breeze, travelling across the blue clouds : did even one of them reach you?"*
 
 There is something incredibly delicate about these lines. Nature becomes a messenger of love, carrying unspoken feelings across distances. The breeze, the flowers and the clouds seem to participate in this silent conversation.
+
+## 3. Sri Sri
+
+Next comes *Maha Kavi* Sri Sri, the revolutionary voice of modern Telugu poetry.
+
+Known as *Viplava Kavi*, he brought an entirely different energy to Telugu verse. His poetry challenged conventions, questioned social structures, and stirred people into thought and action.
+
+His words carried urgency, conviction, and an unmistakable sense of movement.
+
+Even when he turned to love, his poetry was never passive. There was life, intensity, and an almost restless energy in the way he expressed emotion.
+
+Consider these lines from *Na Hrudayamlo Nidurinche Cheli*, from the movie *Aradhana*:
+<iframe
+  width="560"
+  height="315"
+  src="https://www.youtube.com/embed/Opm7vOCMLpA"
+  title="Na Hrudayamlo Nidurinche Cheli - Aradhana"
+  frameborder="0"
+  allowfullscreen>
+</iframe>
+“Na ganamulo neeve, pranamla pulakarinchinave, pallaviga palakarincharaave…”
+
+*“You are the melody in my song; you have stirred my very soul with a thrill of life. Won't you greet me, becoming the opening verse of my song?”*
+
+Here, love becomes music itself. The beloved isn't merely remembered; she becomes the very life of the song, its breath and its opening melody.
+
+Even in romance, Sri Sri retains that unmistakable vitality.
 
 Devulapalli doesn't merely describe longing; he paints it. His poetry unfolds like a landscape, where nature and human emotion become inseparable.
