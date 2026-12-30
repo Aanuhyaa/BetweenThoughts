@@ -89,3 +89,32 @@ Consider these lines from *Na Hrudayamlo Nidurinche Cheli*, from the movie *Arad
 Here, love becomes music itself. The beloved isn't merely remembered; she becomes the very life of the song, its breath and its opening melody.
 
 Even in romance, Sri Sri retains that unmistakable vitality.
+
+## 4. Dasarathi Krishnamacharya
+
+After experiencing Sri Sri's brand of revolution, Telugu audiences encounter another powerful voice of resistance in Dasarathi Krishnamacharya.
+
+A poet of immense depth and conviction, Dasarathi was deeply influenced by the struggles and transformations of his time. His poetry rose from the soil, carrying the fire of resistance, yet remained rooted in the richness and elegance of classical Telugu.
+
+When Dasarathi turned to cinema, he brought this same emotional intensity to his lyrics.
+
+Take *Neevu Ravu, Nidra Radu* from *Poola Rangadu*:
+<iframe
+  width="560"
+  height="315"
+  src="https://www.youtube.com/embed/uqPFJtyhvFA"
+  title="Neevu Ravu Nidra Radu - Poola Rangadu"
+  frameborder="0"
+  allowfullscreen>
+</iframe>
+
+“Tara jabili okati sarasamade aa rey,
+Chinta chikati okati chinnaboye ee rey…”
+
+*“Once, the moon and a star shared a moment of romance in the night; tonight, even that darkness of sorrow seems to have faded away.”*
+
+There is a striking contrast in these lines. A night that once held the brightness of the moon and the joy of togetherness now feels dark and incomplete.
+
+The longing here goes beyond missing a person. It is also a yearning for a time that has passed, for a happiness that once existed, and for a spark that seems to have disappeared.
+
+Dasarathi gives separation a certain weight — the ache of remembering what life once felt like.
