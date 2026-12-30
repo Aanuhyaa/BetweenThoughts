@@ -61,6 +61,8 @@ Carried on the wings of the flower-scented breeze, travelling across the blue cl
 
 There is something incredibly delicate about these lines. Nature becomes a messenger of love, carrying unspoken feelings across distances. The breeze, the flowers and the clouds seem to participate in this silent conversation.
 
+Devulapalli doesn't merely describe longing; he paints it. His poetry unfolds like a landscape, where nature and human emotion become inseparable.
+
 ## 3. Sri Sri
 
 Next comes *Maha Kavi* Sri Sri, the revolutionary voice of modern Telugu poetry.
@@ -87,5 +89,3 @@ Consider these lines from *Na Hrudayamlo Nidurinche Cheli*, from the movie *Arad
 Here, love becomes music itself. The beloved isn't merely remembered; she becomes the very life of the song, its breath and its opening melody.
 
 Even in romance, Sri Sri retains that unmistakable vitality.
-
-Devulapalli doesn't merely describe longing; he paints it. His poetry unfolds like a landscape, where nature and human emotion become inseparable.
