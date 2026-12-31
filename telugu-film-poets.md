@@ -151,3 +151,29 @@ The imagery is tender, almost intimate. Flowers bloom, the moon waits, and dream
 Love here turns inward. It becomes a quiet murmur, a secret prayer, an emotion that doesn't need to be announced.
 
 Athreya's *viraham* isn't simply despair. It is an awareness of love, of absence, and of the many emotions that exist between the two.
+
+## 6. Arudra
+
+Known by his pen name Arudra, he was a poet, lyricist, playwright and literary critic who could move effortlessly between intellectual depth and tender emotion.
+
+A disciple of Sri Sri's progressive literary spirit, Arudra brought together social awareness, philosophical thought and an unmistakable sense of humour in his writing.
+
+Many of his film songs are wonderfully situational, playful and closely woven into the narrative. Yet, every now and then, he surprised us with something gentle and introspective.
+
+*Oohalu Gusagusalade* is one such example.
+
+<iframe width="560" height="315"
+src="https://www.youtube.com/embed/hlrhFTJBep8"
+title="Telugu film song"
+allowfullscreen>
+</iframe>
+
+“Oohalu gusagusalade,
+Na hrudayam ugisalade…” - “My thoughts whisper, and my heart stirs with excitement…”
+
+The melody lingers long after it ends, standing apart from his more playful and situational compositions. It is refreshingly soft, yet emotionally rich.
+
+In just a few words, Arudra captures that delicate space between silence and emotion. It is almost as though love is thinking aloud, even when the person in love has said nothing.
+
+It is, quite simply, the sound of love thinking of itself.
+
