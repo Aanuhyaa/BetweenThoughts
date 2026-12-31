@@ -139,11 +139,11 @@ Take *Neevu Leka Veena Mogalenu Annadi* from *Dr. Chakravarthy*:
 
 “Jaji poolu neeki roju roju pooche,
 Choochi choochi paapam somasillipoye,
-Chandamama neeki tongi tongi chusi,
+Chandamama neeki tongi tongi chuchi,
 Sarasanu levani allukalu boye…”
 And then:
-“Kalalu leni neeku kalalu kuda rave,
-Talupulani neeku terchi vunchinanu,
+“Kalalanina ninnu kannula chudamanna, nidura rani naaku kalalu kuda rave,
+Talupulani neeki terachi vunchinanu,
 Talapulu enno dachivunchinanu…”
 
 The imagery is tender, almost intimate. Flowers bloom, the moon waits, and dreams and thoughts remain behind closed doors.
