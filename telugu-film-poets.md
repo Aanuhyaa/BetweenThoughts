@@ -171,9 +171,9 @@ allowfullscreen>
 “Oohalu gusagusalade,
 Na hrudayam ugisalade…” - “My thoughts whisper, and my heart stirs with excitement…”
 
-The melody lingers long after it ends, standing apart from his more playful and situational compositions. It is refreshingly soft, yet emotionally rich.
+These lines capture the quiet excitement of unspoken love, when thoughts begin to whisper and the heart finds its own voice.
+The melody lingers long after it ends, standing apart from his more playful and situational compositions. It is refreshingly soft, yet emotionally rich, revealing softer side of Arudra.
 
-In just a few words, Arudra captures that delicate space between silence and emotion. It is almost as though love is thinking aloud, even when the person in love has said nothing.
+It is the sound of love, quietly awakening.
 
-It is, quite simply, the sound of love thinking of itself.
 
